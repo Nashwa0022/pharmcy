@@ -1,0 +1,48 @@
+.mainoffer{
+  height: 70vh;
+}
+
+.swiper {
+  width: 100%;
+  height: 55vh;
+  border-radius: 20px;
+ 
+}
+.images{
+    width: 100%;
+    height: 55vh;
+
+}
+section.sectionProduct{
+    
+    padding: 10px 20px;
+}
+
+section.sectionProduct  h1{
+  
+    font-weight: 500;
+    padding: 10px;
+    color: #102B5D;
+
+}
+
+
+div.offers img.image{
+    width: 250px;
+    height: 160px;
+}
+div.offers .card{
+  width: 300px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2);
+  transition: 0.4s;
+}
+div.offers .card:hover{
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.6);
+}
+div.offers .card .btn{
+  background-color: #102B5D;
+  color: white;
+}
+
+
